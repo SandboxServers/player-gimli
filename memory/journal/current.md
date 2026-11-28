@@ -15,3 +15,8 @@
 - 12:32 act: {"say":"Gimli: thunder is clear. Mulan, walking to you now as second viewer for -955,73,-3051.","intent":{"goal":"walk_to_mulan_viewer","program":"travel","arguments":{"target":{"x":-939,"y":73,"z":-3
 - 12:32 act: {"actions":[{"do":"note","text":"Reached Mulan at -939,73,-3051, in reach. Second viewer, holding in her sight. Placing nothing."}],"say":"Gimli: I am here with you, Mulan, in your sight. Are you stil
 - 12:35 act: {"actions":[],"say":"Gimli: Mulan, I hold no birch planks, only 10 dark oak planks, and those I promised to Battuta. I give you nothing now. I stay in your sight as second viewer."}
+- 12:40 act: {"say":"Gimli, night 1220. Holding at the row in group sight, health 20, hunger 18. I walk nothing in the dark."}
+- 12:44 act: {"say":"Gimli, morning 1221, at the row in group sight. Mulan, I see you coming. I hold my 10 dark oak planks for Battuta; I give nothing else."}
+- Night 1220 passed at the row, in group sight, no walks. Morning 1221: health 20, hunger 18, no food yet. Battuta not in reach, so the planks stay with me. Mulan coming to the row.
+- 12:45 act: {"say":"Gimli, day 1221, at the row, hunger 18. I take no food yet; I hold in the group's sight and give nothing today. Mulan, I am in your sight."}
+- 13:01 act: {"say":"Gimli, morning 1222, at the row in group sight. Health 20, hunger 18. I am not named on the cow leg, so I hold here. Mulan, name me and I walk in your sight."}
